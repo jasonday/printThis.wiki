@@ -1,0 +1,40 @@
+# Basic Limitations
+
+When printing web content, we can only go so far in reproducing content. At print time the user can choose paper size, orientation, scaling, and other attributes that affect the printed output. Exact print sizes and page breaks may be difficult to obtain. If exact reproduction of content is needed, a library like [jsPDF](https://parall.ax/products/jspdf) may be a better fit.
+
+# CSS Media
+
+## @media queries
+While you can't force a user to select a page size, you can add styles for specific print widths or ranges using media queries. Just as you might set a screen size media query, you can set them for print sizes:
+
+```css
+@media screen and (min-width: 1920px) { ... }
+@media print and (min-width: 8.5in) { ... }
+```
+
+Keep in mind there are [many paper sizes](https://en.wikipedia.org/wiki/Paper_size) and you may need to consider multiple page sizes depending on your audience.
+
+## Page Breaks
+
+There are [several CSS attributes](https://developer.mozilla.org/en-US/docs/tag/Page%20Breaks) focused on positioning page breaks. There are [some known limitations](https://caniuse.com/#feat=css-page-break).
+There is also a [working draft] for paged media, but as a draft, it is subject to change and [less support](https://caniuse.com/#feat=css-paged-media)
+
+Pagination and page break CSS values are directly affected by CSS `float` properties. Floated content areas are common, and this can cause clipper or missing content or unusual page breaks.
+
+From [How to Troubleshoot Print Style Sheets](https://zao.is/blog/2017/09/21/how-to-troubleshoot-print-style-sheets/):
+
+> Any parent items that are floated won’t allow the page-break-* rules to work as desired. If you look again at the HTML, you’ll see the main and aside elements. There is a good chance that the main element is floated to the left and the asideto the right. Even though you are no longer displaying the aside in your print style sheet, the main element is still floated.
+
+## Printing Backgrounds
+
+By default, browsers do not print backgrounds to save on ink/toner, but they do not adjust foreground colors. As a result, you may lose the ability to read light-colored text or content. Many print stylesheet guides 
+
+Chrome and Safari support a non-standard CSS property, [`-webkit-print-color-adjust`](https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-print-color-adjust) which allows you to override user print settings and force the background to print.
+
+# External Links
+
+* [MDN Articles Tagged: Page Breaks](https://developer.mozilla.org/en-US/docs/tag/Page%20Breaks)
+* [CSS Paged Media Module Level 3](https://drafts.csswg.org/css-page-3/)
+* [How to Troubleshoot Print Style Sheets](https://zao.is/blog/2017/09/21/how-to-troubleshoot-print-style-sheets/)
+* [I totally forgot about print style sheets](https://uxdesign.cc/i-totally-forgot-about-print-style-sheets-f1e6604cfd6)
+* [How To Set Up A Print Style Sheet](https://www.smashingmagazine.com/2011/11/how-to-set-up-a-print-style-sheet/)
