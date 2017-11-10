@@ -5,9 +5,9 @@ When printing web content, we can only go so far in reproducing content. At prin
 # CSS
 
 ## Styling
-There are two methods to styling printed content with printThis. 
+There are two methods for styling printed content with printThis. 
 1. You can use the `loadCSS` option to include a new stylesheet that will affect the rendered content of the print only
-2. You can add the media query `@media print {}` with specific print styles to your current page CSS. This method has the added benefit of being able to set print styles for when users use `ctrl + P` instead of triggering printThis.
+2. You can add the media query `@media print {}` containing specific print styles to the current page CSS. This method has the added benefit of being able to set print styles for when users use `ctrl + P` instead of triggering printThis.
 
 ## @media queries
 While you can't force a user to select a page size, you can add styles for specific print widths or ranges using media queries. Just as you might set a screen size media query, you can set them for print sizes:
