@@ -6,7 +6,7 @@ When printing web content, we can only go so far in reproducing content. At prin
 
 ## Styling
 There are two methods for styling printed content with printThis. 
-1. You can use the `loadCSS` option to include a new stylesheet that will affect the rendered content of the print only
+1. You can use the `loadCSS` option to include a special stylesheet for the printed content. This CSS file will only affect the rendered output of the print. 
 2. You can add the media query `@media print {}` containing specific print styles to the current page CSS. This method has the added benefit of being able to set print styles for when users use `ctrl + P` instead of triggering printThis.
 
 ## @media queries
