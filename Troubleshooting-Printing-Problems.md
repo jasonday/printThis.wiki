@@ -36,3 +36,7 @@ If you are trying to print a canvas element, please remember that canvas support
 Setting a paper size or page scale is outside the scope of printThis. You can use print stylesheet or `@media print {...}` media query to set styles and some page break behavior, but the user has the ability to choose the page size and other characteristics in the print dialog *after the JavaScript is executed*.
 
 If you require fine-grained control over the output format, you might consider generating a PDF with a tool like [jsPDF](https://parall.ax/products/jspdf).
+
+# I get JavaScript Errors
+
+If the selected area(s) of your page contains scripts, they will run when the content loads in the printThis iframe. It is extremely rare to need a script to run for printing. You can usually resolve script errors during print with the option `removeScripts: true`.
