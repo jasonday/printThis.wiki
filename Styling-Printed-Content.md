@@ -1,8 +1,13 @@
 # Basic Limitations
 
-When printing web content, we can only go so far in reproducing content. At print time the user can choose paper size, orientation, scaling, and other attributes that affect the printed output. Exact print sizes and page breaks may be difficult to obtain. If exact reproduction of content is needed, a library like [jsPDF](https://parall.ax/products/jspdf) may be a better fit.
+When printing web content, we can only go so far in reproducing content. At print time the user can choose paper size, orientation, scaling, grayscale, and other attributes that affect the printed output. Exact print sizes, page breaks and an exact 1:1 copy of styling may be difficult to obtain. If exact reproduction of content is needed, a library like [jsPDF](https://parall.ax/products/jspdf) may be a better fit.
 
-# CSS Media
+# CSS
+
+## Styling
+There are two methods to styling printed content with printThis. 
+1. You can use the `loadCSS` option to include a new stylesheet that will affect the rendered content of the print only
+2. You can add the media query `@media print {}` with specific print styles to your current page CSS. This method has the added benefit of being able to set print styles for when users use `ctrl + P` instead of triggering printThis.
 
 ## @media queries
 While you can't force a user to select a page size, you can add styles for specific print widths or ranges using media queries. Just as you might set a screen size media query, you can set them for print sizes:
