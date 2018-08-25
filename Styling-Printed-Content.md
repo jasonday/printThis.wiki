@@ -36,6 +36,20 @@ By default, browsers do not print backgrounds to save on ink/toner, but they do 
 
 Chrome and Safari support a non-standard CSS property, [`-webkit-print-color-adjust`](https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-print-color-adjust) which allows you to override user print settings and force the background to print.
 
+## Removing Browser Headers & Footers
+
+Most browsers will add a header and footer to printed pages with information such as the URL, page number, and perhaps date and time. There are no universal methods to hide these elements but [using the `@page` directive](https://caniuse.com/#feat=css-paged-media) to remove the margins currently works in Chrome and Firefox:
+
+```css
+@media print {
+  @page {
+    margin: 0; 
+  }
+}
+```
+
+You may need to add some margin or padding to the `<body>` tag so you do not print all the way to the edges.
+
 # External Links
 
 * [MDN Articles Tagged: Page Breaks](https://developer.mozilla.org/en-US/docs/tag/Page%20Breaks)
@@ -43,3 +57,5 @@ Chrome and Safari support a non-standard CSS property, [`-webkit-print-color-adj
 * [How to Troubleshoot Print Style Sheets](https://zao.is/blog/2017/09/21/how-to-troubleshoot-print-style-sheets/)
 * [I totally forgot about print style sheets](https://uxdesign.cc/i-totally-forgot-about-print-style-sheets-f1e6604cfd6)
 * [How To Set Up A Print Style Sheet](https://www.smashingmagazine.com/2011/11/how-to-set-up-a-print-style-sheet/)
+* [W3C CSS2 Paged Media Spec](https://www.w3.org/TR/1998/REC-CSS2-19980512/page.html)
+* [W3C CSS Paged Media Module Level 3](https://drafts.csswg.org/css-page-3/)
