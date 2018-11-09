@@ -36,6 +36,8 @@ By default, browsers do not print backgrounds to save on ink/toner, but they do 
 
 Chrome and Safari support a non-standard CSS property, [`-webkit-print-color-adjust`](https://developer.mozilla.org/en-US/docs/Web/CSS/-webkit-print-color-adjust) which allows you to override user print settings and force the background to print.
 
+Backgrounds in tables seem to be less consistent. You may be successful adding a `<div>` to the table cell and styling backgrounds on the div, instead/as well.
+
 ## Removing Browser Headers & Footers
 
 Most browsers will add a header and footer to printed pages with information such as the URL, page number, and perhaps date and time. There are no universal methods to hide these elements but [using the `@page` directive](https://caniuse.com/#feat=css-paged-media) to remove the margins currently works in Chrome and Firefox:
