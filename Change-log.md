@@ -1,3 +1,30 @@
+11/03/2018
+* Added fix for canvas data attribute removal from apires03
+* Bumped to 1.14.1
+
+07/15/2018
+* Merge support for print event handlers from eakkew
+* Include fix for CSS Variables (via inline styles set on HTML tag)
+* Make documentation consistent
+* Bump to 1.14.0
+
+07/15/2018
+* Merge removeInlineSelector to filter which inline styles are removed from kory75
+* Remove "experimental" tag from Canvas support. We're pretty stable at this point
+* Bump to 1.13.0
+
+03/18/2018
+* Fixed importStyle
+* Bumped to 1.12.3
+
+01/10/2018
+* Merged fix for top-level Canvas support
+* Bumped to 1.12.2
+
+12/17/2017
+* Merged fix for jQuery version limit from nip3o
+* Bumped to 1.12.1
+
 10/30/2017
 * Merged simpler form clone from Subtletree
 * Updated README to correct 1.9.1 reference to past-tense
