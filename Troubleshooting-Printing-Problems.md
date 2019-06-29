@@ -13,7 +13,7 @@ One of the simplest tests for missing print content is to disable the import of 
 
 ```javascript
 $myPrintArea.printThis({
-  debug: true
+  debug: true,
   importCSS: false,
   importStyle: false,
   printDelay: 5000,
