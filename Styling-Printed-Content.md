@@ -21,7 +21,7 @@ Keep in mind there are [many paper sizes](https://en.wikipedia.org/wiki/Paper_si
 
 ## Page Breaks
 
-There are [several CSS attributes](https://developer.mozilla.org/en-US/docs/tag/Page%20Breaks) focused on positioning page breaks. There are [some known limitations](https://caniuse.com/#feat=css-page-break).
+There are [several CSS attributes](https://developer.mozilla.org/en-US/docs/Web/CSS/break-after) focused on positioning page breaks. There are [some known limitations](https://caniuse.com/?search=break-after).
 There is also a [working draft] for paged media, but as a draft, it is subject to change and [less support](https://caniuse.com/#feat=css-paged-media)
 
 Pagination and page break CSS values are directly affected by CSS `float` properties. Floated content areas are common, and this can cause clipper or missing content or unusual page breaks.
